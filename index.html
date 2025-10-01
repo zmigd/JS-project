@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Меблерія</title>
+    <link rel="icon" type="image/x-icon" href="/JS-project/assets/fav-BWGFD_i3.svg" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+      integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <script type="module" crossorigin src="/JS-project/index.js"></script>
+    <link rel="modulepreload" crossorigin href="/JS-project/assets/vendor-U7RKvRu8.js">
+    <link rel="stylesheet" crossorigin href="/JS-project/assets/vendor-BNf27X3G.css">
+    <link rel="stylesheet" crossorigin href="/JS-project/assets/index-B8wGd4dL.css">
+  </head>
+  <body>
+    <header class="section-header">
+  <div class="container header-container">
+    <a class="header-logo" href="./index.html">
+      <svg class="header-logo-icon" width="159" height="35">
+        <use href="/JS-project/assets/symbol-defs-BleBxGOx.svg#icon-Frame-1"></use>
+      </svg>
+    </a>
+    <div class="header-right">
+      <nav class="header-nav">
+        <ul class="header-nav-list">
+          <li class="header-nav-item">
+            <a class="header-nav-link" href="#our-furniture-section"
+              >Наші меблі</a
+            >
+          </li>
+          <li class="header-nav-item">
+            <a class="header-nav-link" href="#about">Про нас</a>
+          </li>
+          <li class="header-nav-item">
+            <a class="header-nav-link" href="#faq-section">Часті питання</a>
+          </li>
+          <li class="header-nav-item">
+            <a class="header-nav-link" href="#reviews">Відгуки</a>
+          </li>
+        </ul>
+      </nav>
+      <a class="header-btn" href="#our-furniture-section">До покупок</a>
+    </div>
+    <button class="menu-btn" type="button" data-menu-open>
+      <svg class="header-btn-icon" width="32" height="32">
+        <use href="/JS-project/assets/symbol-defs-BleBxGOx.svg#icon-menu"></use>
+      </svg>
+    </button>
+  </div>
+
+  <div class="mobile-menu" data-menu>
+    <div class="mobile-menu-content">
+      <div class="logo-btn-container">
+        <a class="logo-menu" href="./index.html">
+          <svg class="header-logo-icon" width="159" height="35">
+            <use href="/JS-project/assets/symbol-defs-BleBxGOx.svg#icon-Frame-1"></use>
+          </svg>
+        </a>
+        <button class="mobile-menu-close" type="button" data-menu-close>
+          <img class="icon-close" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAgEASABIAAD/2wBDAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/2wBDAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/wAARCAAQABADAREAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD9A/2gv2gP26f+CDX7dnj79oD49+Ofip+2T/wSf/bP+LDa94x8Xa0X8RfEH9kz4h+Ijb2FjaWlnZw22naRomi6VZ2OieHtB0m00fwf438F6Jp+i6RZaF460C1ttVi7i9dU/wADJuUJXd3Fv7j079lf46/tvf8ABbr9tfwB+1n8JvHHxS/Y9/4JM/skfErUNQ+E/wDY7nw78Q/24viB4ekv/D+sz+JbG8hurK6+F0sMuqaB4n03UrTUtC0TSbvUvBmmRah8SLzxNr3w6d23pol+IJynK6uoJ/8AgX/A/rfZ3xz/AGWf22P+C2/7cPjb4U/tY+APiT+yR/wSa/Y6+KjaSPhNqd62hePv24/iJ4caG9sPEtzq2hX01tcfCy7srm01LT/Euhale6No2g6lHpfg7Ub74jahr/iX4dmsnbZL8QalOVndQi9v5n/l/W5w37Mn7Mf7e/8AwQ3/AG9/A37O37OvgX4mftjf8Enf2xviZPZeHfDllcJqvjP9jvxnqqXGp6vrGsavqlxZ6ToegaHpNneaprOs6reaX4a+JHhrS5ZJZdO+J+nRprqV4u26f4AlKErK7g3939fj6gD/2Q==" width="16" height="16" />
+        </button>
+      </div>
+      <nav class="mobile-nav">
+        <ul class="mobile-nav-list">
+          <li class="mobile-nav-item">
+            <a href="#our-furniture-section">Наші меблі</a>
+          </li>
+          <li class="mobile-nav-item"><a href="#about">Про нас</a></li>
+          <li class="mobile-nav-item">
+            <a href="#faq-section">Часті питання</a>
+          </li>
+          <li class="mobile-nav-item"><a href="#reviews">Відгуки</a></li>
+        </ul>
+      </nav>
+      <a class="mobile-btn" href="#our-furniture-section">До покупок</a>
+    </div>
+  </div>
+</header>
+
+    <main>
+      <section class="hero">
+  <div class="container hero__container">
+    <div class="hero__content">
+      <h1 class="hero__title">Створіть свій ідеальний дім</h1>
+      <p class="hero__text">
+        Відкрийте для себе колекцію стильних та комфортних меблів, які
+        перетворять ваш простір. Наша продукція поєднує в собі елегантність та
+        функціональність.
+      </p>
+      <a href="#reviews"
+        ><button class="hero__button">Що про нас думають</button></a
+      >
+    </div>
+  </div>
+</section>
+
+      <section class="our-furniture" id="our-furniture-section">
+  <div class="container">
+    <h1 class="our-furniture-header">Наші меблі</h1>
+    <p class="our-furniture-description">
+      Знайдіть ідеальні рішення для вашого інтер'єру
+    </p>
+    <ul class="categories-list">
+      <li class="category-card all">
+        <p class="category-title"></p>
+      </li>
+      <li class="category-card sofa">
+        <p class="category-title"></p>
+      </li>
+      <li class="category-card wardrobe">
+        <p class="category-title"></p>
+      </li>
+      <li class="category-card bed">
+        <p class="category-title"></p>
+      </li>
+      <li class="category-card table"><p class="category-title"></p></li>
+      <li class="category-card chairs">
+        <p class="category-title"></p>
+      </li>
+      <li class="category-card kitchen">
+        <p class="category-title"></p>
+      </li>
+      <li class="category-card childrens-room">
+        <p class="category-title"></p>
+      </li>
+      <li class="category-card office">
+        <p class="category-title"></p>
+      </li>
+      <li class="category-card entryway">
+        <p class="category-title"></p>
+      </li>
+      <li class="category-card bathroom">
+        <p class="category-title"></p>
+      </li>
+      <li class="category-card patio">
+        <p class="category-title"></p>
+      </li>
+      <li class="category-card decor">
+        <p class="category-title"></p>
+      </li>
+    </ul>
+    <ul class="furniture-list"></ul>
+    <div class="loader-more-container">
+      <span class="loader-more hidden"></span>
+    </div>
+    <button class="load-more-btn hidden" type="button">Показати ще</button>
+  </div>
+</section>
+
+      <section class="about" id="about">
+  <div class="container about-case">
+    <div class="about-info">
+      <h2 class="about-title">Про Меблерію</h2>
+      <p class="about-text">
+        У Меблерії ми прагнемо створювати затишок та функціональність у кожному
+        домі. Наша місія - пропонувати високоякісні меблі, що поєднують у собі
+        сучасний дизайн, довговічність та доступність. Ми віримо, що ідеальний
+        інтер'єр починається з правильних меблів.
+      </p>
+    </div>
+    <div class="about-img">
+      <picture class="about-picture">
+        <source
+          media="(min-width: 1440px)"
+          srcset="/JS-project/assets/about-us-desk-_ZdfsWv4.webp 1x, /JS-project/assets/about-us-desk@2x-D_YUg2MD.webp 2x"
+        />
+        <source
+          media="(min-width: 768px)"
+          srcset="/JS-project/assets/about-us-tablet-DUhi4k8t.webp 1x, /JS-project/assets/about-us-tablet@2x-B-GXsy5r.webp 2x"
+        />
+        <source
+          media="(max-width: 767px)"
+          srcset="/JS-project/assets/about-us-BskN3hu9.webp 1x, /JS-project/assets/about-us@2x-BEbEpLYn.webp 2x"
+        />
+        <img
+          class="about-img"
+          src="/JS-project/assets/about-us-BskN3hu9.webp"
+          width="335"
+          height="436"
+          alt="About Us"
+        />
+      </picture>
+    </div>
+  </div>
+</section>
+
+      <section class="faq" id="faq-section">
+      <div class="container faq-case accordion-container">
+        <h2 class="faq-title">Часті питання</h2>
+
+        <div class="accordion" id="faq" data-accordion data-close-others>
+          <div class="ac ac-first">
+            <h3 class="ac-header">
+              <button class="ac-trigger">
+                Як здійснюється доставка меблів?
+              </button>
+            </h3>
+            <div class="ac-panel">
+              <p>
+                Ми доставляємо замовлення по всій Україні через надійні служби.
+                Термін доставки зазвичай складає 3–7 днів залежно від регіону.
+              </p>
+            </div>
+          </div>
+
+          <div class="ac">
+            <h3 class="ac-header">
+              <button class="ac-trigger">
+                Чи є можливість вибрати колір або матеріал?
+              </button>
+            </h3>
+            <div class="ac-panel">
+              <p>
+                Так, у багатьох моделях доступні варіанти оббивки та кольорів.
+                Усі доступні опції вказані на сторінці товару.
+              </p>
+            </div>
+          </div>
+
+          <div class="ac">
+            <h3 class="ac-header">
+              <button class="ac-trigger">
+                Чи можна повернути товар, якщо він не підійшов?
+              </button>
+            </h3>
+            <div class="ac-panel">
+              <p>
+                Так, ви можете повернути товар протягом 14 днів, якщо він не був
+                у користуванні та збережений у первинному вигляді.
+              </p>
+            </div>
+          </div>
+
+          <div class="ac">
+            <h3 class="ac-header">
+              <button class="ac-trigger">
+                Чи надаєте ви послугу збирання меблів?
+              </button>
+            </h3>
+            <div class="ac-panel">
+              <p>
+                Так, під час оформлення замовлення можна обрати послугу
+                збирання. Наші майстри зберуть меблі у зручний для вас час.
+              </p>
+            </div>
+          </div>
+
+          <div class="ac">
+            <h3 class="ac-header">
+              <button class="ac-trigger">Як здійснити оплату?</button>
+            </h3>
+            <div class="ac-panel">
+              <p>
+                Ми приймаємо оплату карткою онлайн, банківським переказом або
+                післяплатою при отриманні.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      
+    </section>
+      <section
+  class="modal visually-hidden"
+  role="dialog"
+  aria-labelledby="modal-title"
+>
+  <div class="modal_container">
+    <button class="modal_close" aria-label="Закрити модальне вікно">×</button>
+
+    <article class="modal_content">
+      <figure class="modal_main-image">
+        <img class="modal-img" src="" alt="" />
+      </figure>
+      <div class="modal_thumbnails"></div>
+
+      <div class="modal_details">
+    <h2 id="modal-title" class="modal_title"></h2>
+    <p class="modal_category"></p>
+    <p class="modal_price"></p>
+    <div class="modal_rate"></div>
+    <div class="modal_colors">
+      <p class="modal_colors-title">Колір</p>
+      <div class="color-checkboxes"></div>
+    </div>
+    <p class="modal_description"></p>
+    <p class="modal_sizes"></p>
+    <button data-modal-open type="button" class="modal_order-btn">Перейти до замовлення</button>
+    </article>
+  </div>
+</section>
+
+      <section class="reviews" id="reviews">
+  <div class="reviews-main container">
+    <h2 class="reviews-title">Відгуки клієнтів</h2>
+    <p class="reviews-description">
+      Дізнайтеся, що кажуть наші задоволені клієнти про наші меблі.
+    </p>
+
+    <div class="swiper reviews-swiper">
+      <div class="swiper-wrapper" slides-per-view="3"></div>
+    </div>
+
+    <div class="reviews-slider">
+      <div class="reviews-actual-slide"></div>
+
+      <div class="reviews-slider-btn">
+        <span class="icon-btn before">
+          <svg class="icon icon-slider" width="24" height="24">
+            <use href="/JS-project/assets/iconsa-DiTGRDqn.svg#icon-before"></use>
+          </svg>
+        </span>
+
+        <span class="icon-btn after">
+          <svg class="icon icon-slider" width="24" height="24">
+            <use href="/JS-project/assets/iconsa-DiTGRDqn.svg#icon-after"></use>
+          </svg>
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+    </main>
+    <footer class="footer">
+  <div class="container footer-container">
+    <div class="footer-logo">
+      <a href="./index.html">
+        <svg class="footer-logo-svg" width="221" height="50">
+          <use href="/JS-project/assets/icons-D_v9p-EB.svg#icon-Frame-1"></use>
+        </svg>
+      </a>
+    </div>
+
+    <ul class="nav">
+      <li class="footer-nav-item">
+        <a href="#our-furniture-section">Наші меблі</a>
+      </li>
+      <li class="footer-nav-item"><a href="#about">Про нас</a></li>
+      <li class="footer-nav-item"><a href="#faq-section">Часті питання</a></li>
+      <li class="footer-nav-item"><a href="#reviews">Відгуки</a></li>
+    </ul>
+    <div class="footer-socials">
+      <a href="#" class="footer-social-link">
+        <svg class="footer-social-icon" width="25" height="25">
+          <use href="/JS-project/assets/icons-D_v9p-EB.svg#icon-youtube"></use>
+        </svg>
+      </a>
+      <a href="#" class="footer-social-link">
+        <svg class="footer-social-icon" width="25" height="25">
+          <use href="/JS-project/assets/icons-D_v9p-EB.svg#icon-instagram"></use>
+        </svg>
+      </a>
+      <a href="#" class="footer-social-link">
+        <svg class="footer-social-icon" width="25" height="25">
+          <use href="/JS-project/assets/icons-D_v9p-EB.svg#icon-Facebook"></use>
+        </svg>
+      </a>
+    </div>
+    <div class="footer-copyright">
+      <p class="copyright-text">&copy; 2023. RawuMe. Всі права захищені</p>
+    </div>
+  </div>
+</footer>
+
+    <div id="order-backdrop" class="backdrop" aria-hidden="true">
+  <div
+    class="modal-order"
+    role="dialog"
+    aria-labelledby="order-title"
+    aria-modal="true"
+  >
+    <button class="modal-button-close" aria-label="Закрити модальне вікно">
+      <img src="data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M14.8353%2014.3639L14.3638%2014.8353C14.1035%2015.0956%2013.6814%2015.0956%2013.421%2014.8353L7.99988%209.41408L2.57868%2014.8352C2.31838%2015.0956%201.89626%2015.0956%201.63591%2014.8352L1.1645%2014.3638C0.904151%2014.1035%200.904151%2013.6814%201.1645%2013.421L6.58568%207.99988L1.1645%202.57868C0.904151%202.31838%200.904151%201.89626%201.1645%201.63591L1.6359%201.16451C1.89625%200.90416%202.31838%200.90416%202.57868%201.16451L7.99988%206.58568L13.421%201.1645C13.6814%200.904151%2014.1035%200.904151%2014.3638%201.1645L14.8353%201.6359C15.0956%201.89625%2015.0956%202.31838%2014.8353%202.57868L9.41408%207.99988L14.8353%2013.421C15.0956%2013.6814%2015.0956%2014.1035%2014.8353%2014.3639Z'%20fill='%23080C09'/%3e%3c/svg%3e" alt="">
+    </button>
+
+    <h2 class="title-order" id="order-title">
+      Замовити зворотний <br />зв’язок
+    </h2>
+
+    <form class="modal-form" novalidate>
+      <div class="modal-div-input_label">
+        <label class="modal-label" for="user-name">Ім’я*</label>
+        <input
+          class="modal-input"
+          id="user-name"
+          name="user-name"
+          type="text"
+          placeholder="Дмитро"
+          required
+        />
+      </div>
+
+      <div class="modal-div-input_label">
+        <label class="modal-label" for="user-phone">Телефон*</label>
+        <input
+          class="modal-input"
+          id="user-phone"
+          name="user-phone"
+          type="tel"
+          placeholder="+38 (099) 123 22 11"
+          required
+        />
+      </div>
+
+      <div class="modal-div-input_label">
+        <label class="modal-label" for="user-comment">Коментар</label>
+        <textarea
+          class="modal-texarea"
+          id="user-comment"
+          name="user-comment"
+          placeholder="Type your message..."
+        ></textarea>
+      </div>
+
+      <button class="modal-btn" type="submit">Надіслати заявку</button>
+    </form>
+  </div>
+</div>
+
+
+  </body>
+</html>
